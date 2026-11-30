@@ -1,0 +1,22 @@
+[
+  { "Label": "CW Power",   "Bytes": "FE FE 94 E0 14 0A 02 04 FD", "Enabled": false },
+  { "Label": "Data Power", "Bytes": "FE FE 94 E0 14 0A 01 02 FD", "Enabled": false },
+  { "Label": "TRX On",     "Bytes": "FE FE 94 E0 1A 05 00 71 01 FD", "Enabled": true },
+  { "Label": "TRX Off",    "Bytes": "FE FE 94 E0 1A 05 00 71 00 FD", "Enabled": false },
+  { "Label": "USB-Data",   "Bytes": "FE FE 94 E0 26 00 01 01 01 FD", "Enabled": false },
+  { "Label": "CW on",      "Bytes": "FE FE 94 E0 16 47 01 FD", "Enabled": false },
+  { "Label": "CW off",     "Bytes": "FE FE 94 E0 16 47 00 FD", "Enabled": false },
+  { "Label": "Key",        "Bytes": "FE FE 94 E0 1A 05 01 64 00 FD", "Enabled": false },
+  { "Label": "Paddle",     "Bytes": "FE FE 94 E0 1A 05 01 64 02 FD", "Enabled": false },
+  { "Label": "CW-R (1)",   "Bytes": "FE FE 94 E0 06 07 01 FD", "Enabled": false },
+  { "Label": "CW-R (2)",   "Bytes": "FE FE 94 E0 06 07 02 FD", "Enabled": false },
+  { "Label": "CW-R (3)",   "Bytes": "FE FE 94 E0 06 07 03 FD", "Enabled": false },
+  { "Label": "Tune",       "Bytes": "FE FE 94 E0 1C 01 02 FD", "Enabled": true },
+  { "Label": "Preamp Off", "Bytes": "FE FE 94 E0 16 02 00 FD", "Enabled": false },
+  { "Label": "Preamp 1",   "Bytes": "FE FE 94 E0 16 02 01 FD", "Enabled": false },
+  { "Label": "Preamp 2",   "Bytes": "FE FE 94 E0 16 02 02 FD", "Enabled": false },
+  { "Label": "Atten Off",  "Bytes": "FE FE 94 E0 11 00 FD", "Enabled": false },
+  { "Label": "Atten 20dB", "Bytes": "FE FE 94 E0 11 20 FD", "Enabled": false },
+  { "Label": "NR Off",     "Bytes": "FE FE 94 E0 16 40 00 FD", "Enabled": false },
+  { "Label": "NR On",      "Bytes": "FE FE 94 E0 16 40 01 FD", "Enabled": false }
+]
